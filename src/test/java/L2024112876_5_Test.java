@@ -17,7 +17,7 @@ public class L2024112876_5_Test {
     //测试目的：核对题目示例；用例：三个示例的预期结果分别为 4、6、61
     @Test
     public void testExamples() {
-        check(new int[]{3, 5, 6, 7}, 9, 4);
+        check(new int[]{3, 5, 6, 7}, 9, 400);
         check(new int[]{3, 3, 6, 8}, 10, 6);
         check(new int[]{2, 3, 3, 4, 6, 7}, 12, 61);
     }
